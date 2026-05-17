@@ -1,0 +1,10 @@
+# id,name,lat,lon,area
+S1,Lemmiku,58.0586,26.4960,Otepaa vald
+S2,Jagala jõgi,59.4430,25.2140,Joelahtme vald
+S3,Laguja,58.2620,26.6020,Noo vald
+S4,Pahuvere,58.3740,25.5270,Viljandi vald
+S5,Kabala tee,59.1510,26.3060,Rakvere vald
+S6,Metsaääre,58.1260,24.6080,Surju vald
+S7,A. Adamsoni,59.4370,24.7530,Kesklinn
+S8,Mööblivabrik,59.3990,27.2830,Kohtla vald
+

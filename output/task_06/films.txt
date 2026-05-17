@@ -1,0 +1,7 @@
+# title|director|producer|releaseDate|runningTimeMinutes|description
+Spirited Away|Hayao Miyazaki|Toshio Suzuki|2001|125|A girl enters a mysterious spirit world.
+My Neighbor Totoro|Hayao Miyazaki|Toru Hara|1988|86|Two sisters meet friendly forest spirits.
+Princess Mononoke|Hayao Miyazaki|Toshio Suzuki|1997|134|A conflict between nature and industry.
+Howl's Moving Castle|Hayao Miyazaki|Toshio Suzuki|2004|119|A cursed girl meets a wizard with a moving castle.
+Kiki's Delivery Service|Hayao Miyazaki|Hayao Miyazaki|1989|103|A young witch starts a delivery business.
+

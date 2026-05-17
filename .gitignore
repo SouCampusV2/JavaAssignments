@@ -1,0 +1,16 @@
+# Java build artifacts
+**/*.class
+
+# Input task descriptions
+tasksTXT/
+
+# Generated study notes/logs per task
+output/**/notes.md
+output/**/logs.txt
+
+# Optional local IDE files
+.idea/
+.vscode/
+*.iml
+
+SPRINTS.md
